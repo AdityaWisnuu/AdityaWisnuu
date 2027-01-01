@@ -1,15 +1,15 @@
 # Hi, I'm Aditya Wisnuu
 
-### Crafting the Decentralized Future from Jogja.
+### Building fintech and web3 products from Jogja.
 
-I am a **Web3 Frontend Engineer** specializing in connecting complex smart contracts with intuitive user interfaces. I don't just write code; I build seamless on-chain experiences using **TypeScript** and **Solidity**.
+I'm a **Software Engineer** who turns smart contracts into apps people can actually use. Mostly **TypeScript**, with **Solidity** when it needs to go on-chain.
 
-- 🔭 **Currently building:** USDX — stablecoin platform (web app, back-office & mobile frontend).
-- 🎤 **Speaking at:** Coinfest Asia 2026, Bali.
-- 🤝 **Community:** running devweb3jogja — Yogyakarta's web3 developer community.
-- 🧪 **Past project:** [ScaleX Protocol](https://github.com/ScaleX-Protocol) — CLOB DEX dashboard with integrated lending and real-time order book.
-- 👯 **Open to:** Collaboration on DeFi, NFT platforms, and open-source Web3 projects.
-- ⚡ **Fun fact:** I brew code and coffee with equal passion in Yogyakarta.
+- 🔭 **Building:** USDX, a stablecoin platform (web app, back office & mobile)
+- 🧪 **Previously:** [ScaleX Protocol](https://github.com/ScaleX-Protocol), an order book DEX with built-in lending
+- 🤝 **Community:** DevRel at devweb3jogja, Yogyakarta's web3 developer community
+- 🎤 **Spoke at:** Coinfest Asia 2026, Bali
+- 👯 **Open to:** fintech, DeFi & open-source web3 projects
+- ⚡ **Fun fact:** I also study law, so I read regulations as well as docs
 
 ---
 
